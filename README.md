@@ -1,6 +1,6 @@
 # CS651 Project 1 — Part 3: Roomwise on AWS S3
 
-**Deployed site:** http://cs651-project1-part3-roomwise-20261005-ppatel-v2.s3-website-us-east-1.amazonaws.com
+**Deployed site:** http://cs651-roomwise-lcho-fd7932e.s3-website-us-east-1.amazonaws.com/
 **Demo video:** https://www.youtube.com/watch?v=cL4AlFdA0dI
 **Team:** Roomwise group (based on `sean10203040/CS651-Website-Project`)
 
@@ -8,7 +8,9 @@ Part 3 re-deploys the Roomwise static site on **Amazon S3 static website hosting
 Part 2 used Docker + EC2 (a server); Part 3 needs no server and no container —
 S3 serves the compiled files directly over HTTP.
 
-## Deployment steps
+## Recorded deployment steps
+
+The video and screenshots below show the original Part 3 bucket. The current site runs in the university Learner Lab bucket `cs651-roomwise-lcho-fd7932e` in `us-east-1`.
 
 ### 1. Create the bucket
 In the S3 console, create a bucket with a globally unique name. Ours:
@@ -53,7 +55,7 @@ with the S3 URL visible in the address bar.
 
 The S3 site's Login link opens the [Project 2 sign-in page](https://roomwise-348532082235.us-west1.run.app/login.html) on Cloud Run. Project 2 handles Google sign-in and opens the room planner. The original Project 1 guest demo is available at `guest-login.html`.
 
-For this handoff, upload the built `login.html` and `guest-login.html` to the root of the existing S3 bucket.
+The current bucket serves the complete 16-file build from commit `fd7932e`. To reproduce it, run `npm ci` and `npm run build` in `CS651_Part1_Launchpad/`, then upload the contents of `dist/` to the bucket root.
 
 ## Issues encountered
 
