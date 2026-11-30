@@ -1,6 +1,6 @@
 # CS651 Project 1 — Part 3: Roomwise on AWS S3
 
-**Deployed site:** http://cs651-roomwise-lcho-fd7932e.s3-website-us-east-1.amazonaws.com/
+[Open the Roomwise homepage over HTTPS](https://cs651-roomwise-lcho-fd7932e.s3.us-east-1.amazonaws.com/index.html). Choose **Plan my room** for the Cloud Run app or **Explore an example** for the Project 1 planner.
 **Demo video:** https://www.youtube.com/watch?v=cL4AlFdA0dI
 **Team:** Roomwise group (based on `sean10203040/CS651-Website-Project`)
 
